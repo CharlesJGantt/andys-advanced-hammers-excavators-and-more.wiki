@@ -1,39 +1,27 @@
-# Andy's Advanced Hammers, Excavators & More
+<p align="center">
+  <img src="https://raw.githubusercontent.com/CharlesJGantt/andys-advanced-hammers-excavators-and-more/main/Andys-Advanced-Hammers-Excavators-And-More-Hero-16x9-FINAL.png" alt="Andy's Advanced Hammers, Excavators & More" width="100%">
+</p>
 
-<img src="https://raw.githubusercontent.com/CharlesJGantt/andys-advanced-hammers-excavators-and-more/main/Andys-Advanced-Hammers-Excavators-And-More-Hero-16x9-FINAL.png" alt="Andy's Advanced Hammers, Excavators &amp; More — Bedrock Add-On" width="900">
+# Andy's Advanced Hammers, Excavators & More Wiki
 
-**Five tool families. Seven tiers. Every swing shows you exactly what it will take.**
+**Current version:** 0.1.29
 
-**Current version: 0.1.28** · Minecraft Bedrock 1.26.30 or newer · No experiments · Achievement compatible
+Five families of quiet, previewed area tools make mining, digging, field preparation, harvesting, and planting faster without abandoning vanilla loot, enchanting, durability, or Survival progression. Every family spans Wooden through Netherite, and every action shows its intended area with a live wireframe before it changes the world.
 
-A Minecraft Bedrock add-on adding Hammers, Excavators, Tillers, Scythes, and Seeder Rakes — area tools for the four jobs vanilla makes you do one block at a time.
+## In this wiki
 
-- **Hammers** area-mine stone, ore, and metal in a shape you configure.
-- **Excavators** do the same for dirt, sand, gravel, and snow.
-- **Tillers** prepare a whole 9×9 farm in one interaction, with optimal pumpkin, melon, and sugar cane layouts.
-- **Scythes** sweep vegetation and harvest ripe crops without damaging the farmland.
-- **Seeder Rakes** plant a 4×4 plot from your inventory.
-
-Hold any of them and a wireframe outline shows exactly which blocks that swing will affect, before you commit.
-
-## Quick start
-
-1. Craft an Iron Hammer — three Iron Ingots across the top, Iron–Stick–Iron beneath, a Stick below that.
-2. Hold it and look at a stone wall. A white outline shows the 3×3×2 region the default shape will break.
-3. Break the block you are aiming at. The whole outlined region goes with it.
-4. Crouch and use the Hammer to open the shape menu and change the pattern, orientation, or size.
-
-## Pages
-
-- **[Getting Started](Getting-Started)** — install, activate, first configuration, and the controls for all five tools.
-- **[Features and Configuration](Features-and-Configuration)** — the complete reference: every tool, every menu, every option, tiers, crafting, and enchanting.
-- **[Compatibility and Troubleshooting](Compatibility-and-Troubleshooting)** — supported versions and platforms, limits, and symptom-to-fix entries.
-- **[License and Creator Permissions](License-and-Creator-Permissions)** — player, server, Realm, and creator terms, plus the third-party texture attributions.
+- **[Getting Started](Getting-Started)** — install, activate, and use the tools for the first time.
+- **[Features and Configuration](Features-and-Configuration)** — every tool, personal menu, crafting recipe, and default in depth.
+- **[Admin and Operator Guide](Admin-and-Operator-Guide)** — world settings, operator overrides, dedicated-server commands, and category controls.
+- **[Compatibility and Troubleshooting](Compatibility-and-Troubleshooting)** — supported versions, limits, optional Salvage Table integration, and symptom-to-fix entries.
+- **[License and Creator Permissions](License-and-Creator-Permissions)** — what players, servers, and content creators may do.
 
 ## Reporting a problem
 
-Please report issues on the official CurseForge project page, and include your Bedrock version and platform, the add-on version, which tool and menu settings were in use, whether it was single-player, a server, or a Realm, what you expected, and what happened instead. A screenshot or clip helps for anything visual.
+Open an issue on the official CurseForge project page or the add-on's GitHub repository. Include the details listed on the [Compatibility and Troubleshooting](Compatibility-and-Troubleshooting) page.
 
-## More from Andy
+## Support AndyTheMakerMC
 
-[AndyTheMakerMC.xyz](https://andythemakermc.xyz/) · [YouTube](https://www.youtube.com/@AndyTheMakerMC) · [Twitch](https://twitch.tv/AndyTheMakerMC) · [X](https://x.com/AndyTheMakerMC) · [TikTok](https://www.tiktok.com/@AndyTheMakerMC) · [Instagram](https://www.instagram.com/AndyTheMakerMC)
+![Support Future Addon Development CTA](https://github.com/user-attachments/assets/dc0ebd24-560a-47b9-b13f-d38d46e24d5f)
+
+My Minecraft Bedrock add-ons are free to download and use. If Andy's Advanced Hammers, Excavators & More has been useful, you can help fund continued development, testing, documentation, and new add-ons through [Buy Me a Coffee](https://www.buymeacoffee.com/AndyTheMakerMC) or a direct donation through [Stripe](https://buy.stripe.com/4gM4gz0qu0xwgxw0IfcMM00) — or via [Ko-fi](https://ko-fi.com/andythemaker), [Patreon](https://www.patreon.com/cw/AndyTheMakerMC), or [GitHub Sponsors](https://github.com/sponsors/CharlesJGantt); never required, always appreciated. Visit [AndyTheMakerMC.xyz](https://andythemakermc.xyz/) for the rest of the add-on collection, join the [Discord](https://discord.gg/KVFNHf67Y) or [Facebook Group](https://www.facebook.com/groups/1728623358327048), and follow **@AndyTheMakerMC** for new releases and development updates.

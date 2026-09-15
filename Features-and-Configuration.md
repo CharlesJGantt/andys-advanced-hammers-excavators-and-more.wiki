@@ -1,6 +1,6 @@
 # Features and Configuration
 
-The complete reference for every tool, menu, and option.
+This page documents every player-facing feature and menu item in Andy's Advanced Hammers, Excavators & More, in the order a player meets them. For world settings and server commands, see the [Admin and Operator Guide](Admin-and-Operator-Guide).
 
 ## Tiers
 
@@ -46,17 +46,13 @@ Hammers only take blocks in the **same family** as the block you actually hit. A
 
 Eligible targets are recognised by block tag rather than a fixed list, so modded blocks carrying the standard vanilla stone/metal tags are handled automatically.
 
-![A stair-step tunnel cut through stone with a white outline on the next region](https://raw.githubusercontent.com/CharlesJGantt/andys-advanced-hammers-excavators-and-more/main/screenshots/hammer-stair-step.png)
-
-_A Hammer cutting a descending staircase, with the chat line reporting the last swing._
-
 ## Excavators
 
 The same mechanic for soft ground: dirt, sand, gravel, snow, clay, mud, soul sand, soul soil, and concrete powder.
 
 Dirt-like terrain is treated as one conservative family, so a swing into a grassy hillside clears grass, dirt, coarse dirt, podzol, and rooted dirt together instead of leaving a ragged edge.
 
-![A descending stair-step ramp cut through dirt](https://raw.githubusercontent.com/CharlesJGantt/andys-advanced-hammers-excavators-and-more/main/screenshots/excavator-stair-step.png)
+![A descending stair-step ramp cut through dirt](https://raw.githubusercontent.com/CharlesJGantt/andys-advanced-hammers-excavators-and-more/main/images/excavator-stair-step.png)
 
 _The same pattern on soft ground with an Excavator._
 
@@ -75,7 +71,7 @@ Crouch-use a **Hammer** or **Excavator**. Sets the region both tools break. Save
 
 Largest region: 5 × 5 × 5, hard-capped at **125 blocks**. Defaults: Cuboid, Follow targeted face, 3 × 3 × 2, stair size 3.
 
-![The shape menu showing Pattern, Orientation, and the Cuboid width slider](https://raw.githubusercontent.com/CharlesJGantt/andys-advanced-hammers-excavators-and-more/main/screenshots/shape-menu.png)
+![The shape menu showing Pattern, Orientation, and the Cuboid width slider](https://raw.githubusercontent.com/CharlesJGantt/andys-advanced-hammers-excavators-and-more/main/images/shape-menu.png)
 
 _The shape menu, saved per player and shared by both mining tools._
 
@@ -90,7 +86,7 @@ Use on dirt-like ground to prepare a centred 9×9 field in one interaction:
 
 Tillers and Scythes do not carry Bedrock's built-in hoe interaction, so one click starts the full action instead of tilling a single block first.
 
-![A finished 9 by 9 farmland field with a sealed centre block carrying a fence post](https://raw.githubusercontent.com/CharlesJGantt/andys-advanced-hammers-excavators-and-more/main/screenshots/standard-field-created.png)
+![A finished 9 by 9 farmland field with a sealed centre block carrying a fence post](https://raw.githubusercontent.com/CharlesJGantt/andys-advanced-hammers-excavators-and-more/main/images/standard-field-created.png)
 
 _A finished standard field with Auto water fill on._
 
@@ -104,7 +100,7 @@ Crouch-use a **Tiller**. Saved per player. Under each option the menu prints a l
 | **Auto water fill** | Toggle | Off by default | Fills the centre hole with a waterloggable block from your inventory. |
 | **Raise a lamppost over the filled hole** | Toggle | Off by default | Places a fence and a light on the filled block. |
 
-![The Layout dropdown expanded showing all three plot layouts](https://raw.githubusercontent.com/CharlesJGantt/andys-advanced-hammers-excavators-and-more/main/screenshots/tiller-menu-layout-dropdown.png)
+![The Layout dropdown expanded showing all three plot layouts](https://raw.githubusercontent.com/CharlesJGantt/andys-advanced-hammers-excavators-and-more/main/images/tiller-menu-layout-dropdown.png)
 
 _The three plot layouts._
 
@@ -120,7 +116,7 @@ A mature stem grows its fruit onto a *neighbouring* block, so a solid field of s
 
 **Plant seeds in the white-outlined rows. Leave the green-outlined rows empty.**
 
-![A finished plot of alternating farmland and dirt rows, outlined in white and green](https://raw.githubusercontent.com/CharlesJGantt/andys-advanced-hammers-excavators-and-more/main/screenshots/pumpkin-melon-plot-created.png)
+![A finished plot of alternating farmland and dirt rows, outlined in white and green](https://raw.githubusercontent.com/CharlesJGantt/andys-advanced-hammers-excavators-and-more/main/images/pumpkin-melon-plot-created.png)
 
 _The pumpkin and melon plot: stem rows in white, open fruit rows in green._
 
@@ -130,11 +126,11 @@ A dug water channel every third row, six growing rows between them.
 
 Sugar cane cannot be planted on farmland or a dirt path at all, so the growing rows are set to plain dirt. Ground that is already valid — dirt, grass, coarse dirt, sand, red sand — is left untouched and costs no durability. Every growing row ends up orthogonally beside a channel, which is the condition the plant checks.
 
-**The Tiller digs the channels but does not create water.** One source spreads seven blocks, so two buckets at opposite ends flood each nine-long channel.
+**The Tiller digs the channels but does not create water.** Place one source block in the middle of each nine-long channel; it flows four blocks in both directions and reaches both ends.
 
-![Three parallel dug trenches in a grass field](https://raw.githubusercontent.com/CharlesJGantt/andys-advanced-hammers-excavators-and-more/main/screenshots/sugar-cane-channels-dug.png)
+![Three parallel dug trenches in a grass field](https://raw.githubusercontent.com/CharlesJGantt/andys-advanced-hammers-excavators-and-more/main/images/sugar-cane-channels-dug.png)
 
-_The sugar cane plot after the swing: three channels dug, waiting for two buckets each._
+_The sugar cane plot after the swing: three channels dug, each ready for one centered water source._
 
 ### Auto water fill
 
@@ -143,15 +139,15 @@ Needs two things from your inventory:
 1. A waterloggable block — **mangrove roots** if you have them, otherwise **any stairs**.
 2. A **filled water bucket**.
 
-It places the block in the centre hole, waterlogs it, consumes the block, and returns your bucket empty. The result is a hydrated plot with no pit to fall into. If either item is missing, the hole is left open and you are told which one you need. The tool never creates water for free.
+It places the block in the centre hole, waterlogs it, consumes the block, and returns your bucket empty. The result is a hydrated plot with no pit to fall into. If either item is missing, the hole stays open; the menu's availability labels show what must be carried before use. The tool never creates water for free.
 
 ### Raise a lamppost
 
-Needs a **fence post** and a **torch, soul torch, or any lantern**, and needs the water fill to have placed first, because the lamppost stands on the filled block. The fence goes directly on it, the light on top of the fence. Both are consumed. If the two blocks above the hole are obstructed, the lamppost is skipped and says so. Lanterns are matched by name rather than an allowlist, so lanterns added by other add-ons are accepted as well, and the menu names whichever one it found.
+Needs a **fence post** and a **torch, soul torch, or any lantern**, and needs the water fill to have placed first, because the lamppost stands on the filled block. The fence goes directly on it, the light on top of the fence. Both are consumed. If the two blocks above the hole are obstructed, the lamppost is skipped silently. Lanterns are matched by name rather than an allowlist, so lanterns added by other add-ons are accepted as well, and the menu names whichever one it found.
 
 Neither irrigation placement costs extra durability — you pay with the blocks themselves.
 
-![The Auto water fill toggle with two green availability lines](https://raw.githubusercontent.com/CharlesJGantt/andys-advanced-hammers-excavators-and-more/main/screenshots/tiller-menu-water-fill.png)
+![The Auto water fill toggle with two green availability lines](https://raw.githubusercontent.com/CharlesJGantt/andys-advanced-hammers-excavators-and-more/main/images/tiller-menu-water-fill.png)
 
 _Auto water fill, with both requirements found and named in green._
 
@@ -173,7 +169,7 @@ Supported crops: Wheat, Carrots, Potatoes, Beetroot, Nether Wart, Cocoa, Sweet B
 - Harvested crops stay harvested — no resetting to a young state, no seed consumed, no replanting. Replanting is deliberately left to you, and the Seeder Rake exists for it.
 - The farmland underneath is preserved. Scythes cannot till dirt, cannot create farmland, and **cannot break farmland**, so a held swing that carries past an instantly-harvested crop leaves the field intact.
 
-![A 3 by 3 outline over a large field of carrots](https://raw.githubusercontent.com/CharlesJGantt/andys-advanced-hammers-excavators-and-more/main/screenshots/preview-scythe-harvest.png)
+![A 3 by 3 outline over a large field of carrots](https://raw.githubusercontent.com/CharlesJGantt/andys-advanced-hammers-excavators-and-more/main/images/preview-scythe-harvest.png)
 
 _The Scythe 3x3 harvest preview over a carrot field._
 
@@ -201,7 +197,7 @@ Each cell is checked against real vanilla placement rules before anything is pla
 
 Using the Rake on an existing crop plants around it rather than through it — the plot is anchored to the ground beneath, not the plant.
 
-![The Seeder Rake crop selector showing Carrots with 231 available](https://raw.githubusercontent.com/CharlesJGantt/andys-advanced-hammers-excavators-and-more/main/screenshots/seeder-menu.png)
+![The Seeder Rake crop selector showing Carrots with 231 available](https://raw.githubusercontent.com/CharlesJGantt/andys-advanced-hammers-excavators-and-more/main/images/seeder-menu.png)
 
 _The crop selector, saved per player._
 
@@ -223,7 +219,7 @@ The preview lists only blocks the tool would really change. In the two plot layo
 
 Previews are capped at 128 outlines per refresh so a dense meadow cannot flood the world with helper entities. They clear on crouch, on tool switch, and on leaving the world.
 
-![Alternating white and green outlined rows with a blue centre block](https://raw.githubusercontent.com/CharlesJGantt/andys-advanced-hammers-excavators-and-more/main/screenshots/preview-pumpkin-melon-plot.png)
+![Alternating white and green outlined rows with a blue centre block](https://raw.githubusercontent.com/CharlesJGantt/andys-advanced-hammers-excavators-and-more/main/images/preview-pumpkin-melon-plot.png)
 
 _All three preview shades at once: white to be tilled, green left open, blue for water._
 
@@ -247,34 +243,19 @@ Never taken, in any pattern or area:
 - Anything holding items — Chests, Barrels, Shulker Boxes, Furnaces, Smokers, Blast Furnaces, Hoppers, Dispensers, Droppers, Brewing Stands, Crafters, Decorated Pots, Beehives, Bee Nests, Jukeboxes, Lecterns, Vaults, Trial Spawners
 - Liquids and waterlogged construction blocks
 
-![The Operator overrides section with five enable toggles and a reset toggle](https://raw.githubusercontent.com/CharlesJGantt/andys-advanced-hammers-excavators-and-more/main/screenshots/operator-overrides.png)
+## Crafting Recipes
 
-_The operator overrides section, visible only to operators._
+Each family uses an original shaped grid. Hammers cost five tier materials and two Sticks; Excavators cost five materials and one Stick; Tillers cost four materials and two Sticks; Scythes and Seeder Rakes cost three materials and two Sticks. Wooden recipes accept Planks, Stone accepts Cobblestone/Blackstone/Cobbled Deepslate, and the remaining grid tiers use the matching ingot or gem. Netherite tools upgrade the matching Diamond tool with a Netherite Upgrade Smithing Template and Netherite Ingot.
 
-## Server and world settings
+## Settings and defaults
 
-Each of the five families can be turned off independently. A disabled family stops working immediately, and players are told why rather than being left with a silent tool.
+| Setting | Default | What it controls |
+| --- | --- | --- |
+| Mining pattern | 3×3×2 cuboid | Hammer and Excavator selection shape |
+| Pattern orientation | Follow targeted face | How the mining selection aligns |
+| Tiller layout | Standard field | Which 9×9 plot plan is prepared |
+| Auto water fill | Off | Inventory-funded center irrigation fill |
+| Lamppost and light | Off | Inventory-funded center marker and light |
+| Seeder crop | Wheat Seeds | Which supported plantable the Rake uses |
 
-### World settings screen
-
-The Behavior Pack exposes five toggles under **Global tool availability**: Enable Hammers, Enable Excavators, Enable Tillers, Enable Scythes, Enable Seeder Rakes. All default to on.
-
-### Operator menu
-
-Operators see an extra **Operator overrides** section at the bottom of the shape menu, with the same five toggles plus **Reset overrides to behavior-pack gear settings**. Non-operators never see it.
-
-### Console and command blocks
-
-```text
-scriptevent andys_excavators:set <hammer|excavator|tiller|scythe|seeder> <on|off>
-scriptevent andys_excavators:get <tool>
-scriptevent andys_excavators:list
-scriptevent andys_excavators:status
-scriptevent andys_excavators:reset
-scriptevent andys_excavators:help
-scriptevent andys_excavators:admin
-```
-
-`set` accepts `on`/`off`, `true`/`false`, `yes`/`no`, `1`/`0`, and `enable`/`disable`. `scythe` and `sickle` both work. `list` shows every family and flags which differ from the pack defaults. Anyone who is not an operator or the server console is refused.
-
-Tool availability is stored on the world, so every player sees the same set. Shape, crop choice, and Tiller options are stored per player.
+Normal tool actions and setting saves are silent; the menus and selection previews provide the intended player-facing state.
